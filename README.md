@@ -33,7 +33,7 @@
 <img width="1047" height="452" alt="image" src="https://github.com/user-attachments/assets/347f6a59-7211-41ee-aa1f-a3190c2522b7" />
 
 
-### Name: DHARSHENI K
+### Name: SANJAI U
 ### Register Number: 212224240145
 
 ## RESULT:
